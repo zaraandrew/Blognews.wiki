@@ -30,8 +30,6 @@ The profile picture is one of the key attractions of your Instagram bio, so that
 
 The dimensions of your Instagram profile picture are 110 x 110 pixels, so not absolutely all logos is a natural fit. When you have uploaded your logo and it can't be seen clearly, then it can be worthwhile using an alternative solution logo which includes been tailored for internet sites.
 
-THINK ABOUT YOUR Keywords
-
 Whether or not you are creating a site or a social network profile, keywords will be a part of the process. They are mostly what folks seek out online and can be utilized uniquely on Instagram.
 
 The name field found within the Instagram bio differs from the username, so may be used to detail the business enterprise. For instance, those operating a graphical design company might use “graphical design and marketing” whereas a cleaning company might use “professional residential and corporate cleaning.”
